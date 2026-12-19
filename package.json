@@ -1,0 +1,11 @@
+{
+  "name": "community-donation-portal",
+  "version": "1.0.2",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js",
+    "install:all": "node dev.js --install-only",
+    "build": "npm.cmd run build --prefix client",
+    "start": "npm.cmd start --prefix server"
+  }
+}
