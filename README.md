@@ -146,3 +146,4 @@ NODE_ENV=development
 **MongoDB Compass is not the database server.** For the local URI above, install MongoDB Community Server and make sure its Windows service is running. You can then open Compass and connect to `mongodb://127.0.0.1:27017`. Alternatively, use a MongoDB Atlas connection string as `MONGODB_URI` and ensure the Atlas database user and Network Access allowlist are configured.
 
 If `http://localhost:5173/api/health` returns 404, the updated Vite proxy configuration has not loaded: stop and restart the Vite process after updating `client/vite.config.js`.
+# Community-Donation-Management-Portal 
